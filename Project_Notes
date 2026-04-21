@@ -1,0 +1,40 @@
+***Project Notes / README.md for IoT_TinyML - Activity Context Classifier
+=======================================================================
+PAMAP2 Physical Activity Monitoring Dataset
+--- Contains data of 18 different physical activities, performed by 9 subjects wearing 3 inertial measurment units and a heart rate monitor...
+-- Multivariate, Timeseries
+-- Missing Data Yes
+
+PPG - DaLia
+--- Wrist PPG + accelerometer during various physical activites
+-- Multivariate, Timeseries
+-- Missing Data No
+-- 3D Accelerometer Data + PPG
+
+
+*** PPG vs BPM
+
+PPG (Pohtopletphysmography) - optical technique used by sensors to measure blood volume changes in microvascular bed
+BPM (Beats per minute)      - calculated unit heart rate from PPG signals
+
+* So intaking PPG we will need to us BPM, BPM_Delta and signal_quality
+
+=======================================================================
+Features provided from HR + IMU
+accel_mean
+accel_std
+accel_max
+accel_min
+jerk_mean
+
+---------
+bpm
+bpm_delta
+signal_quality
+
+
+========================================================================
+Classification Models + Architectures
+
+
+

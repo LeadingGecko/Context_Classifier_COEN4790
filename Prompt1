@@ -1,0 +1,23 @@
+Prompt/Information for Iot Tiny ML Context Classifier
+=====================================================
+Author:Giancarlo Passanante Date: 4/4/26
+
+Summary: Using Arduino Nano 33 BLE, MAX30102 Heart Rate Sensor and an .91 OLED Display,
+            we are then researching into small models that can make inferences on real
+            time data, such as Heart Rate, and the onboard IMU sensor, for acceleromter data.
+
+        Model should classify following states
+            -- Excercising
+            -- Rest
+            -- Walking
+
+Reference :
+Proposed_IoT_TinyML.pdf
+https://www.instructables.com/Guide-to-Using-MAX30102-Heart-Rate-and-Oxygen-Sens/
+https://docs.arduino.cc/tutorials/nano-33-ble/imu-accelerometer/
+
+
+======================================================
+Prompting Tasks
+Tone: Professional/Engineering tone evaluating how to go about our project
+Output: .ino file for working arduino libraries provided, .iypnb for which ever model proves to be most effecient for our classification model, readme as well with all prevelant information
